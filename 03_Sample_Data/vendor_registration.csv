@@ -1,0 +1,6 @@
+﻿code,name,quote,rate,freight,packing,gst,payment_days,delivery_days,warranty_months,compliant,gstin,bank_verified,docs,past_otd,quality_ppm,remarks
+V001,Apex Industrial Supplies,AIS/26-27/114,4250,2500,500,18,30,7,12,Yes,29ABCDE1234F1Z5,Yes,Complete,96,450,Standard commercial offer
+V002,Bharat Bearings & Motors,BBM/2026/087,4080,0,0,18,0,15,6,Yes,27BCDEF2345G1Z6,Yes,Complete,88,900,100% advance payment; freight included
+V003,Crown Engineering Traders,CET/Q/6118,4380,1200,300,18,45,5,18,Yes,33CDEFG3456H1Z7,Yes,Complete,98,250,Premium warranty; fastest delivery
+V004,Delta Mechanical House,DMH/POQ/2609,3990,3200,800,18,30,10,12,No - clarification,36DEFGH4567J1Z8,Yes,Incomplete - test certificate missing,82,1400,Lowest basic rate; C3 clearance confirmation pending
+V005,Eastern Industrial Components,EIC/QUO/9021,4310,800,200,18,60,8,12,Yes,19EFGHI5678K1Z9,No - pending,Partial - bank verification pending,92,600,Long payment terms; bank details require independent verification
